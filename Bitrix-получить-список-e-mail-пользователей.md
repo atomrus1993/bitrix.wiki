@@ -7,8 +7,10 @@ global $USER;
 $filter = Array(
 	"ACTIVE" => "Y",
 );
+
 $email = Array();
 $rsUsers = CUser::GetList(($by = "NAME"), ($order = "desc"), $filter);
+
 while ($arUser = $rsUsers->Fetch()) {
 	$email[] = $arUser['EMAIL'];
 }
